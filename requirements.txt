@@ -1,0 +1,1 @@
+# tkinter / urllib / json は標準ライブラリのため追加依存なし
